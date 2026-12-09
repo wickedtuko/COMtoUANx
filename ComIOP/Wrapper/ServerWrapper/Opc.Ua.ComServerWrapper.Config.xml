@@ -4,7 +4,7 @@
   xmlns:ua="http://opcfoundation.org/UA/2008/02/Types.xsd"
   xmlns="http://opcfoundation.org/UA/SDK/Configuration.xsd"
 >
-  <ApplicationName>UA COM Server Wrapper</ApplicationName>
+  <ApplicationName>COMtoUANx</ApplicationName>
   <ApplicationUri>urn:localhost:UA:ComServerWrapper</ApplicationUri>
   <ProductUri>http://opcfoundation.org/UA/ComServerWrapper</ProductUri>
   <ApplicationType>Server_0</ApplicationType>
@@ -15,7 +15,7 @@
     <ApplicationCertificate>
       <StoreType>Directory</StoreType>
       <StorePath>%CommonApplicationData%\OPC Foundation\pki\own</StorePath>
-      <SubjectName>CN=UA COM Server Wrapper, C=US, S=Arizona, O=OPC Foundation, DC=localhost</SubjectName>
+      <SubjectName>CN=COMtoUANx, C=US, S=Texas, O=wickedtuko, DC=localhost</SubjectName>
     </ApplicationCertificate>
 
     <!-- Where the issuer certificate are stored (certificate authorities) -->

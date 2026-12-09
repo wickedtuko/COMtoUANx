@@ -35,10 +35,10 @@ using System.Runtime.InteropServices;
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
 [assembly: AssemblyTitle("Opc.Ua.ComServerWrapper")]
-[assembly: AssemblyDescription("UA COM Server Wrapper")]
+[assembly: AssemblyDescription("COMtoUANx")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("OPC Foundation")]
-[assembly: AssemblyProduct("OPC UA SDK")]
+[assembly: AssemblyCompany("Wiked Tuko")]
+[assembly: AssemblyProduct("COMtoUANx")]
 [assembly: AssemblyCopyright(AssemblyVersionInfo.Copyright)]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]

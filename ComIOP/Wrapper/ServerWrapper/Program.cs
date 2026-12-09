@@ -56,7 +56,7 @@ namespace Opc.Ua.Com.Client
         {
             ApplicationInstance.MessageDlg = new ApplicationMessageDlg();
             ApplicationInstance application = new ApplicationInstance();
-            application.ApplicationName = "UA COM Server Wrapper";
+            application.ApplicationName = "COMtoUANx";
             application.ApplicationType = ApplicationType.Server;
             application.ConfigSectionName = "Opc.Ua.ComServerWrapper";
 
