@@ -62,7 +62,6 @@ namespace Opc.Ua.Server.Controls
             this.components = new System.ComponentModel.Container();
             this.TrayIcon = new System.Windows.Forms.NotifyIcon(this.components);
             this.ServerDiagnosticsCTRL = new Opc.Ua.Server.Controls.ServerDiagnosticsCtrl();
-            this.serverHeaderBranding1 = new Opc.Ua.Server.Controls.HeaderBranding();
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
             this.fileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.exitToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -75,30 +74,16 @@ namespace Opc.Ua.Server.Controls
             // 
             this.TrayIcon.Text = "TrayIcon";
             this.TrayIcon.Visible = true;
-            this.TrayIcon.MouseMove += new System.Windows.Forms.MouseEventHandler(this.TrayIcon_MouseMove);
             this.TrayIcon.DoubleClick += new System.EventHandler(this.TrayIcon_DoubleClick);
+            this.TrayIcon.MouseMove += new System.Windows.Forms.MouseEventHandler(this.TrayIcon_MouseMove);
             // 
             // ServerDiagnosticsCTRL
             // 
             this.ServerDiagnosticsCTRL.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.ServerDiagnosticsCTRL.Location = new System.Drawing.Point(0, 114);
+            this.ServerDiagnosticsCTRL.Location = new System.Drawing.Point(0, 24);
             this.ServerDiagnosticsCTRL.Name = "ServerDiagnosticsCTRL";
-            this.ServerDiagnosticsCTRL.Size = new System.Drawing.Size(739, 368);
+            this.ServerDiagnosticsCTRL.Size = new System.Drawing.Size(739, 458);
             this.ServerDiagnosticsCTRL.TabIndex = 0;
-            // 
-            // serverHeaderBranding1
-            // 
-            this.serverHeaderBranding1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.serverHeaderBranding1.BackColor = System.Drawing.Color.White;
-            this.serverHeaderBranding1.Dock = System.Windows.Forms.DockStyle.Top;
-            this.serverHeaderBranding1.Location = new System.Drawing.Point(0, 24);
-            this.serverHeaderBranding1.MaximumSize = new System.Drawing.Size(0, 100);
-            this.serverHeaderBranding1.MinimumSize = new System.Drawing.Size(500, 90);
-            this.serverHeaderBranding1.Name = "serverHeaderBranding1";
-            this.serverHeaderBranding1.Padding = new System.Windows.Forms.Padding(3);
-            this.serverHeaderBranding1.Size = new System.Drawing.Size(739, 90);
-            this.serverHeaderBranding1.TabIndex = 1;
-            this.serverHeaderBranding1.Visible = false;
             // 
             // menuStrip1
             // 
@@ -122,7 +107,7 @@ namespace Opc.Ua.Server.Controls
             // exitToolStripMenuItem
             // 
             this.exitToolStripMenuItem.Name = "exitToolStripMenuItem";
-            this.exitToolStripMenuItem.Size = new System.Drawing.Size(92, 22);
+            this.exitToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.exitToolStripMenuItem.Text = "E&xit";
             this.exitToolStripMenuItem.Click += new System.EventHandler(this.ExitToolStripMenuItem_Click);
             // 
@@ -137,7 +122,7 @@ namespace Opc.Ua.Server.Controls
             // contentsToolStripMenuItem
             // 
             this.contentsToolStripMenuItem.Name = "contentsToolStripMenuItem";
-            this.contentsToolStripMenuItem.Size = new System.Drawing.Size(122, 22);
+            this.contentsToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.contentsToolStripMenuItem.Text = "&Contents";
             this.contentsToolStripMenuItem.Click += new System.EventHandler(this.ContentsToolStripMenuItem_Click);
             // 
@@ -147,7 +132,6 @@ namespace Opc.Ua.Server.Controls
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(739, 482);
             this.Controls.Add(this.ServerDiagnosticsCTRL);
-            this.Controls.Add(this.serverHeaderBranding1);
             this.Controls.Add(this.menuStrip1);
             this.MainMenuStrip = this.menuStrip1;
             this.Name = "ServerForm";
@@ -165,7 +149,6 @@ namespace Opc.Ua.Server.Controls
 
         private ServerDiagnosticsCtrl ServerDiagnosticsCTRL;
         private System.Windows.Forms.NotifyIcon TrayIcon;
-        private HeaderBranding serverHeaderBranding1;
         private System.Windows.Forms.MenuStrip menuStrip1;
         private System.Windows.Forms.ToolStripMenuItem fileToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem exitToolStripMenuItem;
