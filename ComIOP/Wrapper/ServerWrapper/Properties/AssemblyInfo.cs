@@ -34,7 +34,7 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following 
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("Opc.Ua.ComServerWrapper")]
+[assembly: AssemblyTitle("COMtoUANx")]
 [assembly: AssemblyDescription("COMtoUANx")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("Wiked Tuko")]
