@@ -30,18 +30,22 @@ using System.Text;
 /// </summary>
 internal static class AssemblyVersionInfo
 {
+
     /// <summary>
     /// The current copy right notice.
     /// </summary>
     public const string Copyright = "Copyright © 2019-2026 Wicked Tuko, Copyright © 2004-2019 OPC Foundation, Inc";
 
+    private const string MAJOR = "1";
+    private const string MINOR = "8";
+
     /// <summary>
     /// The current build version.
     /// </summary>
-    public const string CurrentVersion = "1.7.0";
+    public const string CurrentVersion = MAJOR + "." + MINOR + ".0";
 
     /// <summary>
     /// The current build file version.
     /// </summary>
-    public const string CurrentFileVersion = "1.7.0.0";
+    public const string CurrentFileVersion = MAJOR + "." + MINOR + ".0.0";
 }
