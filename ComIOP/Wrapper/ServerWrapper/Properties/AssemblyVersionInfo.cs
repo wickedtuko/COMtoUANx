@@ -37,7 +37,7 @@ internal static class AssemblyVersionInfo
     public const string Copyright = "Copyright © 2019-2026 Wicked Tuko, Copyright © 2004-2019 OPC Foundation, Inc";
 
     private const string MAJOR = "1";
-    private const string MINOR = "8";
+    private const string MINOR = "9";
 
     /// <summary>
     /// The current build version.
