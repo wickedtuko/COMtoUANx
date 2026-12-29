@@ -180,16 +180,10 @@ namespace Opc.Ua.Server.Controls
             }
         }
 
-        private void ContentsToolStripMenuItem_Click(object sender, EventArgs e)
+        private void AboutToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            try
-            {
-                System.Diagnostics.Process.Start( Path.GetDirectoryName(Application.ExecutablePath) + Path.DirectorySeparatorChar + "WebHelp" + Path.DirectorySeparatorChar + "index.htm");
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Unable to launch help documentation. Error: " + ex.Message);
-            }
+            var version = Application.ProductVersion;
+            CenteredMessageBox.Show(this, "OPC COM to UA Next Generation v:" + version);
         }
 
         /// <summary>
@@ -234,6 +228,54 @@ namespace Opc.Ua.Server.Controls
             if (MessageBox.Show(buffer.ToString(), caller.Text, MessageBoxButtons.YesNo) == DialogResult.Yes)
             {
                 e.AcceptAll = true;
+            }
+        }
+    }
+
+    public class  CenteredMessageBox : Form
+    {
+        public CenteredMessageBox(string message, string caption)
+        {
+            Text = caption;
+            StartPosition = FormStartPosition.CenterParent;
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            ShowInTaskbar = false;
+            ClientSize = new Size(360, 140);
+
+            var label = new Label
+            {
+                Text = message,
+                AutoSize = false,
+                TextAlign = ContentAlignment.MiddleCenter,
+                Location = new Point(20, 15),
+                Size = new Size(320, 65)
+            };
+
+            var okButton = new Button
+            {
+                Text = "OK",
+                DialogResult = DialogResult.OK,
+                Size = new Size(80, 28),
+                Location = new Point(140, 95)
+            };
+
+            Controls.Add(label);
+            Controls.Add(okButton);
+
+            AcceptButton = okButton;
+            CancelButton = okButton;
+        }
+
+        public static DialogResult Show(
+            IWin32Window owner,
+            string message,
+            string caption = "Information")
+        {
+            using (var dialog = new CenteredMessageBox(message, caption))
+            {
+                return dialog.ShowDialog(owner);
             }
         }
     }
